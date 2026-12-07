@@ -2,12 +2,6 @@
 
 Slow news, acting like the Economist: a Go web app, hypermedia-driven with htmx, storing the Record in SQLite.
 
-@~/.claude/commons/guides/global.md
-
-@~/.claude/commons/guides/agentic-development.md
-
-@~/.claude/commons/guides/project-knowledge.md
-
 @~/.claude/commons/guides/web-apps.md
 
 @~/.claude/commons/guides/model-calls.md
